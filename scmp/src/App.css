@@ -1,0 +1,7 @@
+.app-background {
+  min-height: 100vh;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTshjFWtqEwkfHLVhSf-CNrhvdsFNGm6I3rSA&s");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
